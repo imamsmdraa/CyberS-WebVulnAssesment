@@ -1,4 +1,4 @@
-# SENTINEL WEB
+# WEB VULN ASSESMENT
 
 **Automated Web Vulnerability & Security Posture Assessment Platform**
 
